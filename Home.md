@@ -1,0 +1,9 @@
+# Pannello
+## Buchi
+Ho realizzato i pannelli seguendo sempre la stessa procedura.
+Ho iniziato partendo dal buco creando un cilindro ad otto lati. Con l'utilizzo di edit poly (vertex) ho eliminato le facce ottenendo un poligono. 
+Ho ruotato l'ottagono ottenuto con ROTATE selezionandolo con il tasto dx (scrivendo 22,5). 
+Ho creato dei loop intorno seezionando gli edge esterni e utilizzando SHIFT+SCALE per due volte.
+Ho selezionato il poligono ottenuto e ho utilizzato il comando MIRROR per poterlo posizionare alla distanza necessaria e crearne quindi diverse copie. In questo modo ho posizionato tutti i buchi di cui avevo necessità per il ripiano.
+## Ripiano
+Ho unito i bordi dei varipoligoni in modo da creare un piano unico con edit poly, selezionando poi gli edges e unindoli con il comando BRIDGE.
