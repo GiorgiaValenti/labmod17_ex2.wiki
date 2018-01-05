@@ -52,6 +52,7 @@ Successivamente ho selezionato tutte le facce tranne gli ottagoni dei buchi (non
 
 ![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/14.PNG)
 
+
 # Vite 101532
 
 Sono partita da un cilindro e con edit poly ho aggiunto dei loop vicino ai bordi superiore ed inferiore.
@@ -73,4 +74,24 @@ Infine ho applicato il turbosmooth inserendo dei loop per mantenere la forma (SH
 ![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/24.PNG)
 
 
+# Chiodo 101221
 
+Sono partita creando un cilindro.
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/25.PNG)
+
+Con il comando edit poly polygon ho selezionato la faccia inferiore e ne ho creata una più piccola interna con il comando INSECT.
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/26.PNG)
+
+Ho poi selezionato la faccia appena creata e con extrude ho creato un secondo cilindro a partire da questa.
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/27.PNG)
+
+Ho poi inserito con SHIFT+R un loop nella parte in fondo del cilindro nuovo. Ho selezionato la faccia inferiore del cilindro e l'ho ristretta con il comando SCALE.
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/28.PNG)
+
+Infine ho utilizzato il comando turbosmooth inserendo dei loop con SHIFT+R per mantenerne la forma.
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/29.PNG)
