@@ -15,12 +15,20 @@ Ho selezionato il poligono ottenuto e ho utilizzato il comando MIRROR per poterl
 
 ![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(93).png)
 
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(96).png)
+
 ## Ripiano
 Ho unito i bordi dei vari poligoni in modo da creare un piano unico con edit poly, selezionando poi gli edges e unendoli con il comando BRIDGE.
 
-![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/5.PNG)
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(97).png)
 
-Ho ottenuto cosi metà del piano, che poi ho specchiato e doppiato con MIRROR.
+Ho selezionato i bordi esterni con edit poly edge e ho allungato con il comando SHIFT+MOVE
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(106).png)
+
+Tenendo sempre selezionati i bordi di prima ho raddrizzato il bordo con il comando SCALE sull'asse delle x o delle y, portando il valore dell'asse a 0.
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(107).png)
 
 Spostandone poi il pivot (HIERARCHY_EFFECT PIVOT ONLY) ho unito le due parti per avere un piano unico e creando un solo oggetto tramite l'uso di ATTACH.
 
