@@ -12,4 +12,15 @@ Ho selezionato il poligono ottenuto e ho utilizzato il comando MIRROR per poterl
 ![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/2.PNG)
 
 ## Ripiano
-Ho unito i bordi dei varipoligoni in modo da creare un piano unico con edit poly, selezionando poi gli edges e unindoli con il comando BRIDGE.
+Ho unito i bordi dei vari poligoni in modo da creare un piano unico con edit poly, selezionando poi gli edges e unendoli con il comando BRIDGE.
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/5.PNG)
+
+Ho ottenuto cosi metà del piano, che poi ho specchiato e doppiato con MIRROR.
+
+Spostandone poi il pivot (HIERARCHY_EFFECT PIVOT ONLY) ho unito le due parti per avere un piano unico e creando un solo oggetto tramite l'uso di ATTACH.
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/8.PNG)
+
+
+
