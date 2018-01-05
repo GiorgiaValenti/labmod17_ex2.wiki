@@ -52,5 +52,25 @@ Successivamente ho selezionato tutte le facce tranne gli ottagoni dei buchi (non
 
 ![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/14.PNG)
 
+# Vite 101532
+
+Sono partita da un cilindro e con edit poly ho aggiunto dei loop vicino ai bordi superiore ed inferiore.
+
+Ho selezionato con edit poly polygon la faccia superiore ed inferiore, utilizzando poi il comando BEVEL.
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/21.PNG)
+
+Ho aggiunto con edit poly due loop al centro (oltre a quello centrale già esistente) con il comando SHIFT+R e ho poi selezionato le facce interne ai loop.
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/22.PNG)
+
+Con il comando EXTRUDE ho poi allargato le facce per creare la forma desiderata.
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/23.PNG)
+
+Infine ho applicato il turbosmooth inserendo dei loop per mantenere la forma (SHIFT+R).
+
+![](https://github.com/GiorgiaValenti/labmod17_ex2/blob/master/img/tutorial/24.PNG)
+
 
 
